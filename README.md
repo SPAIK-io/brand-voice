@@ -400,7 +400,13 @@ Drie waarden vormen de stem:
 
 **Ondernemerschap.** We pakken kansen, groeien proactief, bouwen samen. Dit hoor je in actieve, resultaatgerichte taal.
 
-**Eerlijkheid = Liefde.** Hard op inhoud, zacht op de mens. Dit hoor je in directheid en eerlijkheid over wat wel en niet kan.
+**Eerlijk = Liefde, ook over jezelf.** Hard op inhoud, zacht op de mens. Dit hoor je in directheid en eerlijkheid over wat wel en niet kan. En je ziet het aan hoe we ons opstellen:
+
+1. Je zegt wat je ziet, ook bij de klant, en je geeft toe wat je niet weet.
+2. Je deelt twijfels en fouten vroeg, met het team.
+3. Je kent iedereen in het kernteam echt en bouwt met ieder een band op.
+
+Kwetsbaar is niet alles delen. Je kiest wat past bij de rol en het moment, maar je houdt je kaarten niet tegen de borst.
 
 **Fun.** Serieus maar menselijk. Dit hoor je in knipogen, ps-jes, en de afwezigheid van corporate stijfheid.
 
